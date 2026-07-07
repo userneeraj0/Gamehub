@@ -1,0 +1,6 @@
+{
+  "name": "Mega GameHub",
+  "description": "Neeraj Maurya's Mega GameHub featuring infinite high-score games, beautiful overlay designs, and complete ad optimizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
